@@ -1,0 +1,264 @@
+{
+  "case_id": "nonunique_repair_1034",
+  "seed": 1034,
+  "fixture": "nonunique_repair",
+  "node_count": 7,
+  "dim": 4,
+  "potentials": [
+    [
+      3,
+      -3,
+      2,
+      -3
+    ],
+    [
+      -3,
+      -3,
+      0,
+      -3
+    ],
+    [
+      -2,
+      3,
+      0,
+      3
+    ],
+    [
+      -2,
+      -2,
+      -1,
+      -1
+    ],
+    [
+      -3,
+      -2,
+      -3,
+      -1
+    ],
+    [
+      1,
+      0,
+      2,
+      -2
+    ],
+    [
+      0,
+      0,
+      -2,
+      2
+    ]
+  ],
+  "edges": [
+    {
+      "edge_id": "e00_01",
+      "source": 0,
+      "target": 1,
+      "offset": [
+        -6,
+        0,
+        -2,
+        0
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "e01_02",
+      "source": 1,
+      "target": 2,
+      "offset": [
+        1,
+        6,
+        0,
+        6
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "e02_03",
+      "source": 2,
+      "target": 3,
+      "offset": [
+        0,
+        -5,
+        -1,
+        -4
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "e03_04",
+      "source": 3,
+      "target": 4,
+      "offset": [
+        -1,
+        0,
+        -2,
+        0
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "e04_05",
+      "source": 4,
+      "target": 5,
+      "offset": [
+        4,
+        2,
+        5,
+        -1
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "e05_06",
+      "source": 5,
+      "target": 6,
+      "offset": [
+        -1,
+        0,
+        -3,
+        4
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "e06_00",
+      "source": 6,
+      "target": 0,
+      "offset": [
+        3,
+        -3,
+        4,
+        -5
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "c00_02",
+      "source": 0,
+      "target": 2,
+      "offset": [
+        -5,
+        6,
+        -2,
+        6
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    },
+    {
+      "edge_id": "c01_03",
+      "source": 1,
+      "target": 3,
+      "offset": [
+        1,
+        1,
+        -1,
+        2
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    },
+    {
+      "edge_id": "c02_04",
+      "source": 2,
+      "target": 4,
+      "offset": [
+        -1,
+        -5,
+        -3,
+        -4
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    },
+    {
+      "edge_id": "c03_05",
+      "source": 3,
+      "target": 5,
+      "offset": [
+        3,
+        2,
+        3,
+        -1
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    },
+    {
+      "edge_id": "c04_06",
+      "source": 4,
+      "target": 6,
+      "offset": [
+        3,
+        2,
+        1,
+        3
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    },
+    {
+      "edge_id": "c05_00",
+      "source": 5,
+      "target": 0,
+      "offset": [
+        2,
+        -3,
+        0,
+        -1
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    },
+    {
+      "edge_id": "c06_01",
+      "source": 6,
+      "target": 1,
+      "offset": [
+        -3,
+        -3,
+        2,
+        -5
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    }
+  ],
+  "cycle_edge_ids": [
+    "e00_01",
+    "e01_02",
+    "e02_03",
+    "e03_04",
+    "e04_05",
+    "e05_06",
+    "e06_00"
+  ],
+  "true_repairs": [
+    "e00_01",
+    "e01_02",
+    "e02_03",
+    "e03_04",
+    "e04_05",
+    "e05_06",
+    "e06_00"
+  ],
+  "no_repair_expected": false,
+  "source_seed": 1034,
+  "cycle_holonomy": [
+    0,
+    0,
+    1,
+    0
+  ],
+  "cycle_holonomy_l1": 1,
+  "semantic_defect_edges": [],
+  "notes": "Any one main-cycle edge can absorb the holonomy; labels are set-valued."
+}

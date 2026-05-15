@@ -1,0 +1,5177 @@
+[
+  {
+    "case_id": "no_repair_1000",
+    "seed": 1000,
+    "fixture": "no_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1000",
+    "seed": 1000,
+    "fixture": "no_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1000",
+    "seed": 1000,
+    "fixture": "no_repair",
+    "method": "test_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1000",
+    "seed": 1000,
+    "fixture": "no_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.2,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1000",
+    "seed": 1000,
+    "fixture": "no_repair",
+    "method": "random",
+    "top_ranked_edge": "e01_02",
+    "top3": [
+      "e01_02",
+      "no_repair",
+      "c02_01"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1001",
+    "seed": 1001,
+    "fixture": "single_edge_defect",
+    "method": "carex_multi",
+    "top_ranked_edge": "e01_02",
+    "top3": [
+      "e01_02",
+      "e00_01",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1001",
+    "seed": 1001,
+    "fixture": "single_edge_defect",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1001",
+    "seed": 1001,
+    "fixture": "single_edge_defect",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1001",
+    "seed": 1001,
+    "fixture": "single_edge_defect",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.25,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1001",
+    "seed": 1001,
+    "fixture": "single_edge_defect",
+    "method": "random",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "no_repair",
+      "e03_00"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.16666666666666666,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1002",
+    "seed": 1002,
+    "fixture": "gauge_refactor",
+    "method": "carex_multi",
+    "top_ranked_edge": "e02_03",
+    "top3": [
+      "e02_03",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1002",
+    "seed": 1002,
+    "fixture": "gauge_refactor",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1002",
+    "seed": 1002,
+    "fixture": "gauge_refactor",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1002",
+    "seed": 1002,
+    "fixture": "gauge_refactor",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.16666666666666666,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1002",
+    "seed": 1002,
+    "fixture": "gauge_refactor",
+    "method": "random",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e04_00",
+      "no_repair"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "semantic_invisibility_1003",
+    "seed": 1003,
+    "fixture": "semantic_invisibility",
+    "method": "carex_multi",
+    "top_ranked_edge": "e01_02",
+    "top3": [
+      "e01_02",
+      "e00_01",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1003",
+    "seed": 1003,
+    "fixture": "semantic_invisibility",
+    "method": "curvature_only",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "c01_03",
+      "c02_04"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1003",
+    "seed": 1003,
+    "fixture": "semantic_invisibility",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1003",
+    "seed": 1003,
+    "fixture": "semantic_invisibility",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.25,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1003",
+    "seed": 1003,
+    "fixture": "semantic_invisibility",
+    "method": "random",
+    "top_ranked_edge": "e01_02",
+    "top3": [
+      "e01_02",
+      "e02_03",
+      "e03_04"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "nonunique_repair_1004",
+    "seed": 1004,
+    "fixture": "nonunique_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "e03_04",
+    "top3": [
+      "e03_04",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1004",
+    "seed": 1004,
+    "fixture": "nonunique_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1004",
+    "seed": 1004,
+    "fixture": "nonunique_repair",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1004",
+    "seed": 1004,
+    "fixture": "nonunique_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1004",
+    "seed": 1004,
+    "fixture": "nonunique_repair",
+    "method": "random",
+    "top_ranked_edge": "c01_03",
+    "top3": [
+      "c01_03",
+      "c00_02",
+      "c04_06"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.2,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1005",
+    "seed": 1005,
+    "fixture": "no_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1005",
+    "seed": 1005,
+    "fixture": "no_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1005",
+    "seed": 1005,
+    "fixture": "no_repair",
+    "method": "test_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1005",
+    "seed": 1005,
+    "fixture": "no_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.2,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1005",
+    "seed": 1005,
+    "fixture": "no_repair",
+    "method": "random",
+    "top_ranked_edge": "e02_03",
+    "top3": [
+      "e02_03",
+      "c02_04",
+      "c05_07"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.07692307692307693,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1006",
+    "seed": 1006,
+    "fixture": "single_edge_defect",
+    "method": "carex_multi",
+    "top_ranked_edge": "e07_08",
+    "top3": [
+      "e07_08",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1006",
+    "seed": 1006,
+    "fixture": "single_edge_defect",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1006",
+    "seed": 1006,
+    "fixture": "single_edge_defect",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1006",
+    "seed": 1006,
+    "fixture": "single_edge_defect",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.0625,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1006",
+    "seed": 1006,
+    "fixture": "single_edge_defect",
+    "method": "random",
+    "top_ranked_edge": "c02_04",
+    "top3": [
+      "c02_04",
+      "e06_07",
+      "c07_00"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.058823529411764705,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1007",
+    "seed": 1007,
+    "fixture": "gauge_refactor",
+    "method": "carex_multi",
+    "top_ranked_edge": "e07_08",
+    "top3": [
+      "e07_08",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1007",
+    "seed": 1007,
+    "fixture": "gauge_refactor",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1007",
+    "seed": 1007,
+    "fixture": "gauge_refactor",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1007",
+    "seed": 1007,
+    "fixture": "gauge_refactor",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.0625,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1007",
+    "seed": 1007,
+    "fixture": "gauge_refactor",
+    "method": "random",
+    "top_ranked_edge": "e07_08",
+    "top3": [
+      "e07_08",
+      "e09_00",
+      "c06_08"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "semantic_invisibility_1008",
+    "seed": 1008,
+    "fixture": "semantic_invisibility",
+    "method": "carex_multi",
+    "top_ranked_edge": "e07_08",
+    "top3": [
+      "e07_08",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1008",
+    "seed": 1008,
+    "fixture": "semantic_invisibility",
+    "method": "curvature_only",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "c01_03",
+      "c02_04"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.05263157894736842,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1008",
+    "seed": 1008,
+    "fixture": "semantic_invisibility",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1008",
+    "seed": 1008,
+    "fixture": "semantic_invisibility",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.0625,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1008",
+    "seed": 1008,
+    "fixture": "semantic_invisibility",
+    "method": "random",
+    "top_ranked_edge": "c07_09",
+    "top3": [
+      "c07_09",
+      "c02_04",
+      "e09_10"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.07692307692307693,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "nonunique_repair_1009",
+    "seed": 1009,
+    "fixture": "nonunique_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "e01_02",
+    "top3": [
+      "e01_02",
+      "e00_01",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1009",
+    "seed": 1009,
+    "fixture": "nonunique_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1009",
+    "seed": 1009,
+    "fixture": "nonunique_repair",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1009",
+    "seed": 1009,
+    "fixture": "nonunique_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1009",
+    "seed": 1009,
+    "fixture": "nonunique_repair",
+    "method": "random",
+    "top_ranked_edge": "e05_06",
+    "top3": [
+      "e05_06",
+      "e01_02",
+      "e11_00"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1010",
+    "seed": 1010,
+    "fixture": "no_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1010",
+    "seed": 1010,
+    "fixture": "no_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1010",
+    "seed": 1010,
+    "fixture": "no_repair",
+    "method": "test_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1010",
+    "seed": 1010,
+    "fixture": "no_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.2,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1010",
+    "seed": 1010,
+    "fixture": "no_repair",
+    "method": "random",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e02_00",
+      "no_repair"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1011",
+    "seed": 1011,
+    "fixture": "single_edge_defect",
+    "method": "carex_multi",
+    "top_ranked_edge": "e03_00",
+    "top3": [
+      "e03_00",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e03_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1011",
+    "seed": 1011,
+    "fixture": "single_edge_defect",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e03_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.25,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1011",
+    "seed": 1011,
+    "fixture": "single_edge_defect",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e03_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.25,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1011",
+    "seed": 1011,
+    "fixture": "single_edge_defect",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e03_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1011",
+    "seed": 1011,
+    "fixture": "single_edge_defect",
+    "method": "random",
+    "top_ranked_edge": "e02_03",
+    "top3": [
+      "e02_03",
+      "c02_00",
+      "no_repair"
+    ],
+    "true_repairs": [
+      "e03_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.16666666666666666,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1012",
+    "seed": 1012,
+    "fixture": "gauge_refactor",
+    "method": "carex_multi",
+    "top_ranked_edge": "e02_03",
+    "top3": [
+      "e02_03",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1012",
+    "seed": 1012,
+    "fixture": "gauge_refactor",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1012",
+    "seed": 1012,
+    "fixture": "gauge_refactor",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1012",
+    "seed": 1012,
+    "fixture": "gauge_refactor",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.16666666666666666,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1012",
+    "seed": 1012,
+    "fixture": "gauge_refactor",
+    "method": "random",
+    "top_ranked_edge": "c03_00",
+    "top3": [
+      "c03_00",
+      "e01_02",
+      "c04_01"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.25,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "semantic_invisibility_1013",
+    "seed": 1013,
+    "fixture": "semantic_invisibility",
+    "method": "carex_multi",
+    "top_ranked_edge": "e05_00",
+    "top3": [
+      "e05_00",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e05_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1013",
+    "seed": 1013,
+    "fixture": "semantic_invisibility",
+    "method": "curvature_only",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "c01_03",
+      "c02_04"
+    ],
+    "true_repairs": [
+      "e05_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.08333333333333333,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1013",
+    "seed": 1013,
+    "fixture": "semantic_invisibility",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e05_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.16666666666666666,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1013",
+    "seed": 1013,
+    "fixture": "semantic_invisibility",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e05_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.08333333333333333,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1013",
+    "seed": 1013,
+    "fixture": "semantic_invisibility",
+    "method": "random",
+    "top_ranked_edge": "c04_00",
+    "top3": [
+      "c04_00",
+      "c02_04",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e05_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.2,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "nonunique_repair_1014",
+    "seed": 1014,
+    "fixture": "nonunique_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "e06_00",
+    "top3": [
+      "e06_00",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1014",
+    "seed": 1014,
+    "fixture": "nonunique_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1014",
+    "seed": 1014,
+    "fixture": "nonunique_repair",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1014",
+    "seed": 1014,
+    "fixture": "nonunique_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1014",
+    "seed": 1014,
+    "fixture": "nonunique_repair",
+    "method": "random",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "c05_00",
+      "e03_04"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1015",
+    "seed": 1015,
+    "fixture": "no_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1015",
+    "seed": 1015,
+    "fixture": "no_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1015",
+    "seed": 1015,
+    "fixture": "no_repair",
+    "method": "test_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1015",
+    "seed": 1015,
+    "fixture": "no_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.2,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1015",
+    "seed": 1015,
+    "fixture": "no_repair",
+    "method": "random",
+    "top_ranked_edge": "c05_07",
+    "top3": [
+      "c05_07",
+      "e05_06",
+      "c00_02"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.1111111111111111,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1016",
+    "seed": 1016,
+    "fixture": "single_edge_defect",
+    "method": "carex_multi",
+    "top_ranked_edge": "e08_00",
+    "top3": [
+      "e08_00",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e08_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1016",
+    "seed": 1016,
+    "fixture": "single_edge_defect",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e08_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.1111111111111111,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1016",
+    "seed": 1016,
+    "fixture": "single_edge_defect",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e08_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.1111111111111111,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1016",
+    "seed": 1016,
+    "fixture": "single_edge_defect",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e08_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.05555555555555555,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1016",
+    "seed": 1016,
+    "fixture": "single_edge_defect",
+    "method": "random",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "e04_05",
+      "e06_07"
+    ],
+    "true_repairs": [
+      "e08_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.05555555555555555,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1017",
+    "seed": 1017,
+    "fixture": "gauge_refactor",
+    "method": "carex_multi",
+    "top_ranked_edge": "e07_08",
+    "top3": [
+      "e07_08",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1017",
+    "seed": 1017,
+    "fixture": "gauge_refactor",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1017",
+    "seed": 1017,
+    "fixture": "gauge_refactor",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1017",
+    "seed": 1017,
+    "fixture": "gauge_refactor",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.0625,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1017",
+    "seed": 1017,
+    "fixture": "gauge_refactor",
+    "method": "random",
+    "top_ranked_edge": "e07_08",
+    "top3": [
+      "e07_08",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "semantic_invisibility_1018",
+    "seed": 1018,
+    "fixture": "semantic_invisibility",
+    "method": "carex_multi",
+    "top_ranked_edge": "e06_07",
+    "top3": [
+      "e06_07",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e06_07"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1018",
+    "seed": 1018,
+    "fixture": "semantic_invisibility",
+    "method": "curvature_only",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "c01_03",
+      "c02_04"
+    ],
+    "true_repairs": [
+      "e06_07"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.05555555555555555,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1018",
+    "seed": 1018,
+    "fixture": "semantic_invisibility",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e06_07"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.14285714285714285,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1018",
+    "seed": 1018,
+    "fixture": "semantic_invisibility",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e06_07"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.07142857142857142,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1018",
+    "seed": 1018,
+    "fixture": "semantic_invisibility",
+    "method": "random",
+    "top_ranked_edge": "e08_09",
+    "top3": [
+      "e08_09",
+      "c06_08",
+      "e09_10"
+    ],
+    "true_repairs": [
+      "e06_07"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.25,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "nonunique_repair_1019",
+    "seed": 1019,
+    "fixture": "nonunique_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "e11_00",
+    "top3": [
+      "e11_00",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1019",
+    "seed": 1019,
+    "fixture": "nonunique_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1019",
+    "seed": 1019,
+    "fixture": "nonunique_repair",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1019",
+    "seed": 1019,
+    "fixture": "nonunique_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1019",
+    "seed": 1019,
+    "fixture": "nonunique_repair",
+    "method": "random",
+    "top_ranked_edge": "e09_10",
+    "top3": [
+      "e09_10",
+      "c02_04",
+      "e03_04"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1020",
+    "seed": 1020,
+    "fixture": "no_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1020",
+    "seed": 1020,
+    "fixture": "no_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1020",
+    "seed": 1020,
+    "fixture": "no_repair",
+    "method": "test_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1020",
+    "seed": 1020,
+    "fixture": "no_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.2,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1020",
+    "seed": 1020,
+    "fixture": "no_repair",
+    "method": "random",
+    "top_ranked_edge": "c02_01",
+    "top3": [
+      "c02_01",
+      "e01_02",
+      "e00_01"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.14285714285714285,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1021",
+    "seed": 1021,
+    "fixture": "single_edge_defect",
+    "method": "carex_multi",
+    "top_ranked_edge": "e01_02",
+    "top3": [
+      "e01_02",
+      "e00_01",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1021",
+    "seed": 1021,
+    "fixture": "single_edge_defect",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1021",
+    "seed": 1021,
+    "fixture": "single_edge_defect",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1021",
+    "seed": 1021,
+    "fixture": "single_edge_defect",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.25,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1021",
+    "seed": 1021,
+    "fixture": "single_edge_defect",
+    "method": "random",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1022",
+    "seed": 1022,
+    "fixture": "gauge_refactor",
+    "method": "carex_multi",
+    "top_ranked_edge": "e02_03",
+    "top3": [
+      "e02_03",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1022",
+    "seed": 1022,
+    "fixture": "gauge_refactor",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1022",
+    "seed": 1022,
+    "fixture": "gauge_refactor",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1022",
+    "seed": 1022,
+    "fixture": "gauge_refactor",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.16666666666666666,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1022",
+    "seed": 1022,
+    "fixture": "gauge_refactor",
+    "method": "random",
+    "top_ranked_edge": "c03_00",
+    "top3": [
+      "c03_00",
+      "c00_02",
+      "e00_01"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "semantic_invisibility_1023",
+    "seed": 1023,
+    "fixture": "semantic_invisibility",
+    "method": "carex_multi",
+    "top_ranked_edge": "e03_04",
+    "top3": [
+      "e03_04",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e03_04"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1023",
+    "seed": 1023,
+    "fixture": "semantic_invisibility",
+    "method": "curvature_only",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "c01_03",
+      "c02_04"
+    ],
+    "true_repairs": [
+      "e03_04"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.1,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1023",
+    "seed": 1023,
+    "fixture": "semantic_invisibility",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e03_04"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.25,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1023",
+    "seed": 1023,
+    "fixture": "semantic_invisibility",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e03_04"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1023",
+    "seed": 1023,
+    "fixture": "semantic_invisibility",
+    "method": "random",
+    "top_ranked_edge": "e03_04",
+    "top3": [
+      "e03_04",
+      "c05_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e03_04"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "nonunique_repair_1024",
+    "seed": 1024,
+    "fixture": "nonunique_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "e02_03",
+    "top3": [
+      "e02_03",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1024",
+    "seed": 1024,
+    "fixture": "nonunique_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1024",
+    "seed": 1024,
+    "fixture": "nonunique_repair",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1024",
+    "seed": 1024,
+    "fixture": "nonunique_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1024",
+    "seed": 1024,
+    "fixture": "nonunique_repair",
+    "method": "random",
+    "top_ranked_edge": "e06_00",
+    "top3": [
+      "e06_00",
+      "e03_04",
+      "c02_04"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1025",
+    "seed": 1025,
+    "fixture": "no_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1025",
+    "seed": 1025,
+    "fixture": "no_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1025",
+    "seed": 1025,
+    "fixture": "no_repair",
+    "method": "test_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1025",
+    "seed": 1025,
+    "fixture": "no_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.2,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1025",
+    "seed": 1025,
+    "fixture": "no_repair",
+    "method": "random",
+    "top_ranked_edge": "e07_00",
+    "top3": [
+      "e07_00",
+      "c07_01",
+      "c03_05"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.1,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1026",
+    "seed": 1026,
+    "fixture": "single_edge_defect",
+    "method": "carex_multi",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1026",
+    "seed": 1026,
+    "fixture": "single_edge_defect",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1026",
+    "seed": 1026,
+    "fixture": "single_edge_defect",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1026",
+    "seed": 1026,
+    "fixture": "single_edge_defect",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e00_01"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1026",
+    "seed": 1026,
+    "fixture": "single_edge_defect",
+    "method": "random",
+    "top_ranked_edge": "c01_03",
+    "top3": [
+      "c01_03",
+      "c08_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e00_01"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.1,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1027",
+    "seed": 1027,
+    "fixture": "gauge_refactor",
+    "method": "carex_multi",
+    "top_ranked_edge": "e07_08",
+    "top3": [
+      "e07_08",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1027",
+    "seed": 1027,
+    "fixture": "gauge_refactor",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1027",
+    "seed": 1027,
+    "fixture": "gauge_refactor",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1027",
+    "seed": 1027,
+    "fixture": "gauge_refactor",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.0625,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1027",
+    "seed": 1027,
+    "fixture": "gauge_refactor",
+    "method": "random",
+    "top_ranked_edge": "c08_00",
+    "top3": [
+      "c08_00",
+      "c01_03",
+      "c06_08"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.047619047619047616,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "semantic_invisibility_1028",
+    "seed": 1028,
+    "fixture": "semantic_invisibility",
+    "method": "carex_multi",
+    "top_ranked_edge": "e05_06",
+    "top3": [
+      "e05_06",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e05_06"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1028",
+    "seed": 1028,
+    "fixture": "semantic_invisibility",
+    "method": "curvature_only",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "c01_03",
+      "c02_04"
+    ],
+    "true_repairs": [
+      "e05_06"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.058823529411764705,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1028",
+    "seed": 1028,
+    "fixture": "semantic_invisibility",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e05_06"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.16666666666666666,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1028",
+    "seed": 1028,
+    "fixture": "semantic_invisibility",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e05_06"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.08333333333333333,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1028",
+    "seed": 1028,
+    "fixture": "semantic_invisibility",
+    "method": "random",
+    "top_ranked_edge": "c09_00",
+    "top3": [
+      "c09_00",
+      "c08_10",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e05_06"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.09090909090909091,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "nonunique_repair_1029",
+    "seed": 1029,
+    "fixture": "nonunique_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "e09_10",
+    "top3": [
+      "e09_10",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1029",
+    "seed": 1029,
+    "fixture": "nonunique_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1029",
+    "seed": 1029,
+    "fixture": "nonunique_repair",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1029",
+    "seed": 1029,
+    "fixture": "nonunique_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1029",
+    "seed": 1029,
+    "fixture": "nonunique_repair",
+    "method": "random",
+    "top_ranked_edge": "e01_02",
+    "top3": [
+      "e01_02",
+      "c02_04",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1030",
+    "seed": 1030,
+    "fixture": "no_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1030",
+    "seed": 1030,
+    "fixture": "no_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1030",
+    "seed": 1030,
+    "fixture": "no_repair",
+    "method": "test_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1030",
+    "seed": 1030,
+    "fixture": "no_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.2,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1030",
+    "seed": 1030,
+    "fixture": "no_repair",
+    "method": "random",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "c01_00",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.16666666666666666,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1031",
+    "seed": 1031,
+    "fixture": "single_edge_defect",
+    "method": "carex_multi",
+    "top_ranked_edge": "e03_00",
+    "top3": [
+      "e03_00",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e03_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1031",
+    "seed": 1031,
+    "fixture": "single_edge_defect",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e03_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.25,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1031",
+    "seed": 1031,
+    "fixture": "single_edge_defect",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e03_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.25,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1031",
+    "seed": 1031,
+    "fixture": "single_edge_defect",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e03_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1031",
+    "seed": 1031,
+    "fixture": "single_edge_defect",
+    "method": "random",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "e01_02",
+      "e03_00"
+    ],
+    "true_repairs": [
+      "e03_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1032",
+    "seed": 1032,
+    "fixture": "gauge_refactor",
+    "method": "carex_multi",
+    "top_ranked_edge": "e02_03",
+    "top3": [
+      "e02_03",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1032",
+    "seed": 1032,
+    "fixture": "gauge_refactor",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1032",
+    "seed": 1032,
+    "fixture": "gauge_refactor",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1032",
+    "seed": 1032,
+    "fixture": "gauge_refactor",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.16666666666666666,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1032",
+    "seed": 1032,
+    "fixture": "gauge_refactor",
+    "method": "random",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e02_03",
+      "c04_01"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "semantic_invisibility_1033",
+    "seed": 1033,
+    "fixture": "semantic_invisibility",
+    "method": "carex_multi",
+    "top_ranked_edge": "e01_02",
+    "top3": [
+      "e01_02",
+      "e00_01",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1033",
+    "seed": 1033,
+    "fixture": "semantic_invisibility",
+    "method": "curvature_only",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "c01_03",
+      "c02_04"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1033",
+    "seed": 1033,
+    "fixture": "semantic_invisibility",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1033",
+    "seed": 1033,
+    "fixture": "semantic_invisibility",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.25,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1033",
+    "seed": 1033,
+    "fixture": "semantic_invisibility",
+    "method": "random",
+    "top_ranked_edge": "c01_03",
+    "top3": [
+      "c01_03",
+      "e04_05",
+      "c03_05"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.2,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "nonunique_repair_1034",
+    "seed": 1034,
+    "fixture": "nonunique_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "e05_06",
+    "top3": [
+      "e05_06",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1034",
+    "seed": 1034,
+    "fixture": "nonunique_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1034",
+    "seed": 1034,
+    "fixture": "nonunique_repair",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1034",
+    "seed": 1034,
+    "fixture": "nonunique_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1034",
+    "seed": 1034,
+    "fixture": "nonunique_repair",
+    "method": "random",
+    "top_ranked_edge": "c02_04",
+    "top3": [
+      "c02_04",
+      "c01_03",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1035",
+    "seed": 1035,
+    "fixture": "no_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1035",
+    "seed": 1035,
+    "fixture": "no_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1035",
+    "seed": 1035,
+    "fixture": "no_repair",
+    "method": "test_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1035",
+    "seed": 1035,
+    "fixture": "no_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.2,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1035",
+    "seed": 1035,
+    "fixture": "no_repair",
+    "method": "random",
+    "top_ranked_edge": "e01_02",
+    "top3": [
+      "e01_02",
+      "e02_03",
+      "c06_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.0625,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1036",
+    "seed": 1036,
+    "fixture": "single_edge_defect",
+    "method": "carex_multi",
+    "top_ranked_edge": "e01_02",
+    "top3": [
+      "e01_02",
+      "e00_01",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1036",
+    "seed": 1036,
+    "fixture": "single_edge_defect",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1036",
+    "seed": 1036,
+    "fixture": "single_edge_defect",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1036",
+    "seed": 1036,
+    "fixture": "single_edge_defect",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.25,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1036",
+    "seed": 1036,
+    "fixture": "single_edge_defect",
+    "method": "random",
+    "top_ranked_edge": "c06_08",
+    "top3": [
+      "c06_08",
+      "c07_00",
+      "e03_04"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.0625,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1037",
+    "seed": 1037,
+    "fixture": "gauge_refactor",
+    "method": "carex_multi",
+    "top_ranked_edge": "e07_08",
+    "top3": [
+      "e07_08",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1037",
+    "seed": 1037,
+    "fixture": "gauge_refactor",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1037",
+    "seed": 1037,
+    "fixture": "gauge_refactor",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1037",
+    "seed": 1037,
+    "fixture": "gauge_refactor",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.0625,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1037",
+    "seed": 1037,
+    "fixture": "gauge_refactor",
+    "method": "random",
+    "top_ranked_edge": "e06_07",
+    "top3": [
+      "e06_07",
+      "e09_00",
+      "c06_08"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.047619047619047616,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "semantic_invisibility_1038",
+    "seed": 1038,
+    "fixture": "semantic_invisibility",
+    "method": "carex_multi",
+    "top_ranked_edge": "e04_05",
+    "top3": [
+      "e04_05",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e04_05"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1038",
+    "seed": 1038,
+    "fixture": "semantic_invisibility",
+    "method": "curvature_only",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "c01_03",
+      "c02_04"
+    ],
+    "true_repairs": [
+      "e04_05"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.0625,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1038",
+    "seed": 1038,
+    "fixture": "semantic_invisibility",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e04_05"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.2,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1038",
+    "seed": 1038,
+    "fixture": "semantic_invisibility",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e04_05"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.1,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1038",
+    "seed": 1038,
+    "fixture": "semantic_invisibility",
+    "method": "random",
+    "top_ranked_edge": "e07_08",
+    "top3": [
+      "e07_08",
+      "c10_01",
+      "e08_09"
+    ],
+    "true_repairs": [
+      "e04_05"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.045454545454545456,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "nonunique_repair_1039",
+    "seed": 1039,
+    "fixture": "nonunique_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "e07_08",
+    "top3": [
+      "e07_08",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1039",
+    "seed": 1039,
+    "fixture": "nonunique_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1039",
+    "seed": 1039,
+    "fixture": "nonunique_repair",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1039",
+    "seed": 1039,
+    "fixture": "nonunique_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1039",
+    "seed": 1039,
+    "fixture": "nonunique_repair",
+    "method": "random",
+    "top_ranked_edge": "e08_09",
+    "top3": [
+      "e08_09",
+      "c04_06",
+      "c02_04"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1040",
+    "seed": 1040,
+    "fixture": "no_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1040",
+    "seed": 1040,
+    "fixture": "no_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1040",
+    "seed": 1040,
+    "fixture": "no_repair",
+    "method": "test_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1040",
+    "seed": 1040,
+    "fixture": "no_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_00"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.2,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1040",
+    "seed": 1040,
+    "fixture": "no_repair",
+    "method": "random",
+    "top_ranked_edge": "e01_02",
+    "top3": [
+      "e01_02",
+      "e00_01",
+      "c00_02"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.25,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1041",
+    "seed": 1041,
+    "fixture": "single_edge_defect",
+    "method": "carex_multi",
+    "top_ranked_edge": "e01_02",
+    "top3": [
+      "e01_02",
+      "e00_01",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1041",
+    "seed": 1041,
+    "fixture": "single_edge_defect",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1041",
+    "seed": 1041,
+    "fixture": "single_edge_defect",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1041",
+    "seed": 1041,
+    "fixture": "single_edge_defect",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.25,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1041",
+    "seed": 1041,
+    "fixture": "single_edge_defect",
+    "method": "random",
+    "top_ranked_edge": "e02_03",
+    "top3": [
+      "e02_03",
+      "c00_02",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e01_02"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1042",
+    "seed": 1042,
+    "fixture": "gauge_refactor",
+    "method": "carex_multi",
+    "top_ranked_edge": "e02_03",
+    "top3": [
+      "e02_03",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1042",
+    "seed": 1042,
+    "fixture": "gauge_refactor",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1042",
+    "seed": 1042,
+    "fixture": "gauge_refactor",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1042",
+    "seed": 1042,
+    "fixture": "gauge_refactor",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.16666666666666666,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1042",
+    "seed": 1042,
+    "fixture": "gauge_refactor",
+    "method": "random",
+    "top_ranked_edge": "e01_02",
+    "top3": [
+      "e01_02",
+      "c00_02",
+      "c02_04"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.1111111111111111,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "semantic_invisibility_1043",
+    "seed": 1043,
+    "fixture": "semantic_invisibility",
+    "method": "carex_multi",
+    "top_ranked_edge": "e05_00",
+    "top3": [
+      "e05_00",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e05_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1043",
+    "seed": 1043,
+    "fixture": "semantic_invisibility",
+    "method": "curvature_only",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "c01_03",
+      "c02_04"
+    ],
+    "true_repairs": [
+      "e05_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.08333333333333333,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1043",
+    "seed": 1043,
+    "fixture": "semantic_invisibility",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e05_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.16666666666666666,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1043",
+    "seed": 1043,
+    "fixture": "semantic_invisibility",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e05_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.08333333333333333,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1043",
+    "seed": 1043,
+    "fixture": "semantic_invisibility",
+    "method": "random",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e04_05",
+      "c02_04"
+    ],
+    "true_repairs": [
+      "e05_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.14285714285714285,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "nonunique_repair_1044",
+    "seed": 1044,
+    "fixture": "nonunique_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "e01_02",
+    "top3": [
+      "e01_02",
+      "e00_01",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1044",
+    "seed": 1044,
+    "fixture": "nonunique_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1044",
+    "seed": 1044,
+    "fixture": "nonunique_repair",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1044",
+    "seed": 1044,
+    "fixture": "nonunique_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1044",
+    "seed": 1044,
+    "fixture": "nonunique_repair",
+    "method": "random",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "c06_01",
+      "e06_00"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1045",
+    "seed": 1045,
+    "fixture": "no_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1045",
+    "seed": 1045,
+    "fixture": "no_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1045",
+    "seed": 1045,
+    "fixture": "no_repair",
+    "method": "test_only",
+    "top_ranked_edge": "no_repair",
+    "top3": [
+      "no_repair",
+      "c00_02",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1045",
+    "seed": 1045,
+    "fixture": "no_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.2,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "no_repair_1045",
+    "seed": 1045,
+    "fixture": "no_repair",
+    "method": "random",
+    "top_ranked_edge": "c06_00",
+    "top3": [
+      "c06_00",
+      "c03_05",
+      "c05_07"
+    ],
+    "true_repairs": [
+      "no_repair"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.0625,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1046",
+    "seed": 1046,
+    "fixture": "single_edge_defect",
+    "method": "carex_multi",
+    "top_ranked_edge": "e02_03",
+    "top3": [
+      "e02_03",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1046",
+    "seed": 1046,
+    "fixture": "single_edge_defect",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1046",
+    "seed": 1046,
+    "fixture": "single_edge_defect",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1046",
+    "seed": 1046,
+    "fixture": "single_edge_defect",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.16666666666666666,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "single_edge_defect_1046",
+    "seed": 1046,
+    "fixture": "single_edge_defect",
+    "method": "random",
+    "top_ranked_edge": "e05_06",
+    "top3": [
+      "e05_06",
+      "e06_07",
+      "c04_06"
+    ],
+    "true_repairs": [
+      "e02_03"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.25,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1047",
+    "seed": 1047,
+    "fixture": "gauge_refactor",
+    "method": "carex_multi",
+    "top_ranked_edge": "e07_08",
+    "top3": [
+      "e07_08",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1047",
+    "seed": 1047,
+    "fixture": "gauge_refactor",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1047",
+    "seed": 1047,
+    "fixture": "gauge_refactor",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1047",
+    "seed": 1047,
+    "fixture": "gauge_refactor",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.0625,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "gauge_refactor_1047",
+    "seed": 1047,
+    "fixture": "gauge_refactor",
+    "method": "random",
+    "top_ranked_edge": "c06_08",
+    "top3": [
+      "c06_08",
+      "e03_04",
+      "c04_06"
+    ],
+    "true_repairs": [
+      "e07_08"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.09090909090909091,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "semantic_invisibility_1048",
+    "seed": 1048,
+    "fixture": "semantic_invisibility",
+    "method": "carex_multi",
+    "top_ranked_edge": "e03_04",
+    "top3": [
+      "e03_04",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e03_04"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1048",
+    "seed": 1048,
+    "fixture": "semantic_invisibility",
+    "method": "curvature_only",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "c01_03",
+      "c02_04"
+    ],
+    "true_repairs": [
+      "e03_04"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.06666666666666667,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1048",
+    "seed": 1048,
+    "fixture": "semantic_invisibility",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e03_04"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.25,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1048",
+    "seed": 1048,
+    "fixture": "semantic_invisibility",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e03_04"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.125,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "semantic_invisibility_1048",
+    "seed": 1048,
+    "fixture": "semantic_invisibility",
+    "method": "random",
+    "top_ranked_edge": "c10_01",
+    "top3": [
+      "c10_01",
+      "e10_00",
+      "e03_04"
+    ],
+    "true_repairs": [
+      "e03_04"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "cycle_holonomy_l1": 0,
+    "semantic_defect": true
+  },
+  {
+    "case_id": "nonunique_repair_1049",
+    "seed": 1049,
+    "fixture": "nonunique_repair",
+    "method": "carex_multi",
+    "top_ranked_edge": "e05_06",
+    "top3": [
+      "e05_06",
+      "e00_01",
+      "e01_02"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1049",
+    "seed": 1049,
+    "fixture": "nonunique_repair",
+    "method": "curvature_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1049",
+    "seed": 1049,
+    "fixture": "nonunique_repair",
+    "method": "test_only",
+    "top_ranked_edge": "e00_01",
+    "top3": [
+      "e00_01",
+      "e01_02",
+      "e02_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 1.0,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1049",
+    "seed": 1049,
+    "fixture": "nonunique_repair",
+    "method": "edge_change",
+    "top_ranked_edge": "c00_02",
+    "top3": [
+      "c00_02",
+      "e00_01",
+      "c01_03"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": true,
+    "reciprocal_rank": 0.5,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  },
+  {
+    "case_id": "nonunique_repair_1049",
+    "seed": 1049,
+    "fixture": "nonunique_repair",
+    "method": "random",
+    "top_ranked_edge": "c05_07",
+    "top3": [
+      "c05_07",
+      "c08_10",
+      "c09_11"
+    ],
+    "true_repairs": [
+      "e00_01",
+      "e01_02",
+      "e02_03",
+      "e03_04",
+      "e04_05",
+      "e05_06",
+      "e06_07",
+      "e07_08",
+      "e08_09",
+      "e09_10",
+      "e10_11",
+      "e11_00"
+    ],
+    "top3_hit": false,
+    "reciprocal_rank": 0.25,
+    "cycle_holonomy_l1": 1,
+    "semantic_defect": false
+  }
+]

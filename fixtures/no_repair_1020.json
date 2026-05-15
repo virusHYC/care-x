@@ -1,0 +1,116 @@
+{
+  "case_id": "no_repair_1020",
+  "seed": 1020,
+  "fixture": "no_repair",
+  "node_count": 3,
+  "dim": 3,
+  "potentials": [
+    [
+      -3,
+      -3,
+      0
+    ],
+    [
+      3,
+      0,
+      1
+    ],
+    [
+      -2,
+      -1,
+      3
+    ]
+  ],
+  "edges": [
+    {
+      "edge_id": "e00_01",
+      "source": 0,
+      "target": 1,
+      "offset": [
+        6,
+        3,
+        1
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "e01_02",
+      "source": 1,
+      "target": 2,
+      "offset": [
+        -5,
+        -1,
+        2
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "e02_00",
+      "source": 2,
+      "target": 0,
+      "offset": [
+        -1,
+        -2,
+        -3
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "c00_02",
+      "source": 0,
+      "target": 2,
+      "offset": [
+        1,
+        2,
+        3
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    },
+    {
+      "edge_id": "c01_00",
+      "source": 1,
+      "target": 0,
+      "offset": [
+        -6,
+        -3,
+        -1
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    },
+    {
+      "edge_id": "c02_01",
+      "source": 2,
+      "target": 1,
+      "offset": [
+        5,
+        1,
+        -2
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    }
+  ],
+  "cycle_edge_ids": [
+    "e00_01",
+    "e01_02",
+    "e02_00"
+  ],
+  "true_repairs": [
+    "no_repair"
+  ],
+  "no_repair_expected": true,
+  "source_seed": null,
+  "cycle_holonomy": [
+    0,
+    0,
+    0
+  ],
+  "cycle_holonomy_l1": 0,
+  "semantic_defect_edges": [],
+  "notes": "Flat graph; a correct method should prefer no repair."
+}

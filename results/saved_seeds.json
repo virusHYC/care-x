@@ -1,0 +1,252 @@
+[
+  {
+    "seed": 1000,
+    "fixture": "no_repair",
+    "case_id": "no_repair_1000"
+  },
+  {
+    "seed": 1001,
+    "fixture": "single_edge_defect",
+    "case_id": "single_edge_defect_1001"
+  },
+  {
+    "seed": 1002,
+    "fixture": "gauge_refactor",
+    "case_id": "gauge_refactor_1002"
+  },
+  {
+    "seed": 1003,
+    "fixture": "semantic_invisibility",
+    "case_id": "semantic_invisibility_1003"
+  },
+  {
+    "seed": 1004,
+    "fixture": "nonunique_repair",
+    "case_id": "nonunique_repair_1004"
+  },
+  {
+    "seed": 1005,
+    "fixture": "no_repair",
+    "case_id": "no_repair_1005"
+  },
+  {
+    "seed": 1006,
+    "fixture": "single_edge_defect",
+    "case_id": "single_edge_defect_1006"
+  },
+  {
+    "seed": 1007,
+    "fixture": "gauge_refactor",
+    "case_id": "gauge_refactor_1007"
+  },
+  {
+    "seed": 1008,
+    "fixture": "semantic_invisibility",
+    "case_id": "semantic_invisibility_1008"
+  },
+  {
+    "seed": 1009,
+    "fixture": "nonunique_repair",
+    "case_id": "nonunique_repair_1009"
+  },
+  {
+    "seed": 1010,
+    "fixture": "no_repair",
+    "case_id": "no_repair_1010"
+  },
+  {
+    "seed": 1011,
+    "fixture": "single_edge_defect",
+    "case_id": "single_edge_defect_1011"
+  },
+  {
+    "seed": 1012,
+    "fixture": "gauge_refactor",
+    "case_id": "gauge_refactor_1012"
+  },
+  {
+    "seed": 1013,
+    "fixture": "semantic_invisibility",
+    "case_id": "semantic_invisibility_1013"
+  },
+  {
+    "seed": 1014,
+    "fixture": "nonunique_repair",
+    "case_id": "nonunique_repair_1014"
+  },
+  {
+    "seed": 1015,
+    "fixture": "no_repair",
+    "case_id": "no_repair_1015"
+  },
+  {
+    "seed": 1016,
+    "fixture": "single_edge_defect",
+    "case_id": "single_edge_defect_1016"
+  },
+  {
+    "seed": 1017,
+    "fixture": "gauge_refactor",
+    "case_id": "gauge_refactor_1017"
+  },
+  {
+    "seed": 1018,
+    "fixture": "semantic_invisibility",
+    "case_id": "semantic_invisibility_1018"
+  },
+  {
+    "seed": 1019,
+    "fixture": "nonunique_repair",
+    "case_id": "nonunique_repair_1019"
+  },
+  {
+    "seed": 1020,
+    "fixture": "no_repair",
+    "case_id": "no_repair_1020"
+  },
+  {
+    "seed": 1021,
+    "fixture": "single_edge_defect",
+    "case_id": "single_edge_defect_1021"
+  },
+  {
+    "seed": 1022,
+    "fixture": "gauge_refactor",
+    "case_id": "gauge_refactor_1022"
+  },
+  {
+    "seed": 1023,
+    "fixture": "semantic_invisibility",
+    "case_id": "semantic_invisibility_1023"
+  },
+  {
+    "seed": 1024,
+    "fixture": "nonunique_repair",
+    "case_id": "nonunique_repair_1024"
+  },
+  {
+    "seed": 1025,
+    "fixture": "no_repair",
+    "case_id": "no_repair_1025"
+  },
+  {
+    "seed": 1026,
+    "fixture": "single_edge_defect",
+    "case_id": "single_edge_defect_1026"
+  },
+  {
+    "seed": 1027,
+    "fixture": "gauge_refactor",
+    "case_id": "gauge_refactor_1027"
+  },
+  {
+    "seed": 1028,
+    "fixture": "semantic_invisibility",
+    "case_id": "semantic_invisibility_1028"
+  },
+  {
+    "seed": 1029,
+    "fixture": "nonunique_repair",
+    "case_id": "nonunique_repair_1029"
+  },
+  {
+    "seed": 1030,
+    "fixture": "no_repair",
+    "case_id": "no_repair_1030"
+  },
+  {
+    "seed": 1031,
+    "fixture": "single_edge_defect",
+    "case_id": "single_edge_defect_1031"
+  },
+  {
+    "seed": 1032,
+    "fixture": "gauge_refactor",
+    "case_id": "gauge_refactor_1032"
+  },
+  {
+    "seed": 1033,
+    "fixture": "semantic_invisibility",
+    "case_id": "semantic_invisibility_1033"
+  },
+  {
+    "seed": 1034,
+    "fixture": "nonunique_repair",
+    "case_id": "nonunique_repair_1034"
+  },
+  {
+    "seed": 1035,
+    "fixture": "no_repair",
+    "case_id": "no_repair_1035"
+  },
+  {
+    "seed": 1036,
+    "fixture": "single_edge_defect",
+    "case_id": "single_edge_defect_1036"
+  },
+  {
+    "seed": 1037,
+    "fixture": "gauge_refactor",
+    "case_id": "gauge_refactor_1037"
+  },
+  {
+    "seed": 1038,
+    "fixture": "semantic_invisibility",
+    "case_id": "semantic_invisibility_1038"
+  },
+  {
+    "seed": 1039,
+    "fixture": "nonunique_repair",
+    "case_id": "nonunique_repair_1039"
+  },
+  {
+    "seed": 1040,
+    "fixture": "no_repair",
+    "case_id": "no_repair_1040"
+  },
+  {
+    "seed": 1041,
+    "fixture": "single_edge_defect",
+    "case_id": "single_edge_defect_1041"
+  },
+  {
+    "seed": 1042,
+    "fixture": "gauge_refactor",
+    "case_id": "gauge_refactor_1042"
+  },
+  {
+    "seed": 1043,
+    "fixture": "semantic_invisibility",
+    "case_id": "semantic_invisibility_1043"
+  },
+  {
+    "seed": 1044,
+    "fixture": "nonunique_repair",
+    "case_id": "nonunique_repair_1044"
+  },
+  {
+    "seed": 1045,
+    "fixture": "no_repair",
+    "case_id": "no_repair_1045"
+  },
+  {
+    "seed": 1046,
+    "fixture": "single_edge_defect",
+    "case_id": "single_edge_defect_1046"
+  },
+  {
+    "seed": 1047,
+    "fixture": "gauge_refactor",
+    "case_id": "gauge_refactor_1047"
+  },
+  {
+    "seed": 1048,
+    "fixture": "semantic_invisibility",
+    "case_id": "semantic_invisibility_1048"
+  },
+  {
+    "seed": 1049,
+    "fixture": "nonunique_repair",
+    "case_id": "nonunique_repair_1049"
+  }
+]

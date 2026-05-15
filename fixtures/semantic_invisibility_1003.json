@@ -1,0 +1,170 @@
+{
+  "case_id": "semantic_invisibility_1003",
+  "seed": 1003,
+  "fixture": "semantic_invisibility",
+  "node_count": 6,
+  "dim": 1,
+  "potentials": [
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      -1
+    ],
+    [
+      -2
+    ],
+    [
+      2
+    ],
+    [
+      0
+    ]
+  ],
+  "edges": [
+    {
+      "edge_id": "e00_01",
+      "source": 0,
+      "target": 1,
+      "offset": [
+        1
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "e01_02",
+      "source": 1,
+      "target": 2,
+      "offset": [
+        -2
+      ],
+      "semantic_defect": true,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "e02_03",
+      "source": 2,
+      "target": 3,
+      "offset": [
+        -1
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "e03_04",
+      "source": 3,
+      "target": 4,
+      "offset": [
+        4
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "e04_05",
+      "source": 4,
+      "target": 5,
+      "offset": [
+        -2
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "e05_00",
+      "source": 5,
+      "target": 0,
+      "offset": [
+        0
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "c00_02",
+      "source": 0,
+      "target": 2,
+      "offset": [
+        -1
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    },
+    {
+      "edge_id": "c01_03",
+      "source": 1,
+      "target": 3,
+      "offset": [
+        -3
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    },
+    {
+      "edge_id": "c02_04",
+      "source": 2,
+      "target": 4,
+      "offset": [
+        3
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    },
+    {
+      "edge_id": "c03_05",
+      "source": 3,
+      "target": 5,
+      "offset": [
+        2
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    },
+    {
+      "edge_id": "c04_00",
+      "source": 4,
+      "target": 0,
+      "offset": [
+        -2
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    },
+    {
+      "edge_id": "c05_01",
+      "source": 5,
+      "target": 1,
+      "offset": [
+        1
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    }
+  ],
+  "cycle_edge_ids": [
+    "e00_01",
+    "e01_02",
+    "e02_03",
+    "e03_04",
+    "e04_05",
+    "e05_00"
+  ],
+  "true_repairs": [
+    "e01_02"
+  ],
+  "no_repair_expected": false,
+  "source_seed": 1003,
+  "cycle_holonomy": [
+    0
+  ],
+  "cycle_holonomy_l1": 0,
+  "semantic_defect_edges": [
+    "e01_02"
+  ],
+  "notes": "Semantic defect with zero transport holonomy; curvature-only should fail."
+}

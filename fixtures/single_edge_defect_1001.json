@@ -1,0 +1,120 @@
+{
+  "case_id": "single_edge_defect_1001",
+  "seed": 1001,
+  "fixture": "single_edge_defect",
+  "node_count": 4,
+  "dim": 1,
+  "potentials": [
+    [
+      3
+    ],
+    [
+      -3
+    ],
+    [
+      3
+    ],
+    [
+      3
+    ]
+  ],
+  "edges": [
+    {
+      "edge_id": "e00_01",
+      "source": 0,
+      "target": 1,
+      "offset": [
+        -6
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "e01_02",
+      "source": 1,
+      "target": 2,
+      "offset": [
+        5
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "e02_03",
+      "source": 2,
+      "target": 3,
+      "offset": [
+        0
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "e03_00",
+      "source": 3,
+      "target": 0,
+      "offset": [
+        0
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": true
+    },
+    {
+      "edge_id": "c00_02",
+      "source": 0,
+      "target": 2,
+      "offset": [
+        0
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    },
+    {
+      "edge_id": "c01_03",
+      "source": 1,
+      "target": 3,
+      "offset": [
+        6
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    },
+    {
+      "edge_id": "c02_00",
+      "source": 2,
+      "target": 0,
+      "offset": [
+        0
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    },
+    {
+      "edge_id": "c03_01",
+      "source": 3,
+      "target": 1,
+      "offset": [
+        -6
+      ],
+      "semantic_defect": false,
+      "in_main_cycle": false
+    }
+  ],
+  "cycle_edge_ids": [
+    "e00_01",
+    "e01_02",
+    "e02_03",
+    "e03_00"
+  ],
+  "true_repairs": [
+    "e01_02"
+  ],
+  "no_repair_expected": false,
+  "source_seed": 1001,
+  "cycle_holonomy": [
+    -1
+  ],
+  "cycle_holonomy_l1": 1,
+  "semantic_defect_edges": [],
+  "notes": "Single visible transport defect planted on one cycle edge."
+}

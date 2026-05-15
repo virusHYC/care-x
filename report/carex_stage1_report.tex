@@ -1,0 +1,33 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\begin{document}
+\title{CARE-X Stage 1 Synthetic Benchmark Report}
+\author{CARE-X workbench}
+\date{}
+\maketitle
+\section*{Decision}
+Final decision: \textbf{stage1\_pass}. CARE-X is evaluated here only as a controlled synthetic benchmark for typed project graphs with planted repair labels and adversarial traps. This report does not claim new sheaf theory or real repository validity.
+\section*{Benchmark}
+The run uses 50 deterministic cases over graph sizes from 3 to 12 and fibre dimensions from 1 to 5. Fixtures are no-repair, single-edge defect, gauge-refactor, semantic-invisibility, and nonunique repair.
+\section*{Metrics}
+\begin{tabular}{lccc}
+method & Top-3 recall & MRR & no-repair FPR \\
+\hline
+carex\_multi & 1.00 & 1.00 & 0.00 \\
+curvature\_only & 0.62 & 0.54 & 0.00 \\
+test\_only & 0.66 & 0.58 & 0.00 \\
+edge\_change & 0.22 & 0.23 & 1.00 \\
+random & 0.38 & 0.35 & 1.00 \\
+\end{tabular}
+\section*{Gate Reasons}
+All Stage 1 gates passed on the controlled synthetic benchmark.
+\section*{Machine-Readable Artifacts}
+results/summary.csv\\
+results/summary.json\\
+fixtures/fixture\_summary.json\\
+figures/top3\_recall\_by\_method.svg\\
+figures/mrr\_by\_method.svg\\
+figures/stage1\_gate\_status.svg
+\section*{Scientific Boundary}
+If Stage 1 passes, the permitted claim is limited to controlled synthetic typed project graphs. If Stage 1 fails, the output is a diagnostic or negative result, not a transition to real source extraction.
+\end{document}

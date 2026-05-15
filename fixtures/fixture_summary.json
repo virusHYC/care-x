@@ -1,0 +1,13 @@
+{
+  "case_count": 50,
+  "seed_start": 1000,
+  "seed_end": 1049,
+  "fixture_counts": {
+    "no_repair": 10,
+    "single_edge_defect": 10,
+    "gauge_refactor": 10,
+    "semantic_invisibility": 10,
+    "nonunique_repair": 10
+  },
+  "fixture_dir": "fixtures"
+}

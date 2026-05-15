@@ -1,0 +1,60 @@
+{
+  "decision": "stage1_pass",
+  "gate_pass": true,
+  "gate_reasons": [],
+  "gauge_refactor_fixture_pass": true,
+  "semantic_invisibility_fixture_pass": true,
+  "multi_signal_beats_curvature_only": true,
+  "multi_signal_beats_test_only": true,
+  "summary": {
+    "methods": {
+      "carex_multi": {
+        "case_count": 50.0,
+        "top3_recall": 1.0,
+        "mean_reciprocal_rank": 1.0,
+        "no_repair_false_positive_rate": 0.0
+      },
+      "curvature_only": {
+        "case_count": 50.0,
+        "top3_recall": 0.62,
+        "mean_reciprocal_rank": 0.5434791021671825,
+        "no_repair_false_positive_rate": 0.0
+      },
+      "test_only": {
+        "case_count": 50.0,
+        "top3_recall": 0.66,
+        "mean_reciprocal_rank": 0.576579365079365,
+        "no_repair_false_positive_rate": 0.0
+      },
+      "edge_change": {
+        "case_count": 50.0,
+        "top3_recall": 0.22,
+        "mean_reciprocal_rank": 0.2282896825396825,
+        "no_repair_false_positive_rate": 1.0
+      },
+      "random": {
+        "case_count": 50.0,
+        "top3_recall": 0.38,
+        "mean_reciprocal_rank": 0.351723451385216,
+        "no_repair_false_positive_rate": 1.0
+      }
+    }
+  },
+  "case_count": 50,
+  "seed_start": 1000,
+  "seed_end": 1049,
+  "machine_readable_results": true,
+  "figures": [
+    "figures/top3_recall_by_method.svg",
+    "figures/mrr_by_method.svg",
+    "figures/stage1_gate_status.svg"
+  ],
+  "report": {
+    "pdf_rendered": true,
+    "pdf": "report/carex_stage1_report.pdf",
+    "tex": "report/carex_stage1_report.tex",
+    "readback": "report/carex_stage1_report_readback.txt",
+    "missing_readback_anchors": [],
+    "leak_hits": []
+  }
+}

@@ -1,0 +1,59 @@
+CARE-X Stage 1 Synthetic Benchmark Report
+CARE-X workbench
+
+Decision
+Final decision: stage1 pass. CARE-X is evaluated here only as a controlled synthetic benchmark
+for typed project graphs with planted repair labels and adversarial traps. This report does not
+claim new sheaf theory or real repository validity.
+
+Benchmark
+The run uses 50 deterministic cases over graph sizes from 3 to 12 and fibre dimensions from 1 to
+5. Fixtures are no-repair, single-edge defect, gauge-refactor, semantic-invisibility, and nonunique
+repair.
+
+Metrics
+method
+carex multi
+curvature only
+test only
+edge change
+random
+
+Top-3 recall
+1.00
+0.62
+0.66
+0.22
+0.38
+
+MRR
+1.00
+0.54
+0.58
+0.23
+0.35
+
+no-repair FPR
+0.00
+0.00
+0.00
+1.00
+1.00
+
+Gate Reasons
+All Stage 1 gates passed on the controlled synthetic benchmark.
+
+Machine-Readable Artifacts
+results/summary.csv
+results/summary.json
+fixtures/fixture summary.json
+figures/top3 recall by method.svg
+figures/mrr by method.svg
+figures/stage1 gate status.svg
+
+Scientific Boundary
+If Stage 1 passes, the permitted claim is limited to controlled synthetic typed project graphs. If
+Stage 1 fails, the output is a diagnostic or negative result, not a transition to real source extraction.
+1
+
+
