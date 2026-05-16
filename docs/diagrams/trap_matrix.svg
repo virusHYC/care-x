@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300">
+  <rect width="820" height="300" fill="#ffffff"/>
+  <style>
+    .head { fill:#e0f2fe; stroke:#0f172a; stroke-width:1.5; }
+    .cell { fill:#f8fafc; stroke:#cbd5e1; stroke-width:1.2; }
+    .txt { font-family:Arial, sans-serif; fill:#111827; font-size:15px; }
+    .bold { font-weight:bold; }
+  </style>
+  <rect class="head" x="30" y="30" width="180" height="52"/>
+  <rect class="head" x="210" y="30" width="260" height="52"/>
+  <rect class="head" x="470" y="30" width="320" height="52"/>
+  <text class="txt bold" x="55" y="62">Trap</text>
+  <text class="txt bold" x="240" y="62">What simple checks may do</text>
+  <text class="txt bold" x="500" y="62">CARE-X benchmark question</text>
+  <rect class="cell" x="30" y="82" width="180" height="60"/>
+  <rect class="cell" x="210" y="82" width="260" height="60"/>
+  <rect class="cell" x="470" y="82" width="320" height="60"/>
+  <text class="txt" x="45" y="116">No repair</text>
+  <text class="txt" x="225" y="108">Flag a false positive</text>
+  <text class="txt" x="485" y="108">Can the method stay quiet?</text>
+  <text class="txt" x="485" y="128">False positives matter.</text>
+  <rect class="cell" x="30" y="142" width="180" height="60"/>
+  <rect class="cell" x="210" y="142" width="260" height="60"/>
+  <rect class="cell" x="470" y="142" width="320" height="60"/>
+  <text class="txt" x="45" y="176">Gauge/refactor</text>
+  <text class="txt" x="225" y="168">Mistake representation</text>
+  <text class="txt" x="225" y="188">change for defect</text>
+  <text class="txt" x="485" y="176">Is ranking invariant under</text>
+  <text class="txt" x="485" y="196">benign coordinate changes?</text>
+  <rect class="cell" x="30" y="202" width="180" height="60"/>
+  <rect class="cell" x="210" y="202" width="260" height="60"/>
+  <rect class="cell" x="470" y="202" width="320" height="60"/>
+  <text class="txt" x="45" y="236">Semantic invisible</text>
+  <text class="txt" x="225" y="228">Curvature-only sees</text>
+  <text class="txt" x="225" y="248">no transport defect</text>
+  <text class="txt" x="485" y="236">Can semantic evidence enter</text>
+  <text class="txt" x="485" y="256">without becoming an oracle?</text>
+</svg>

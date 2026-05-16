@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="220" viewBox="0 0 920 220">
+  <rect width="920" height="220" fill="#ffffff"/>
+  <style>
+    .box { fill:#f8fafc; stroke:#334155; stroke-width:2; rx:10; }
+    .edge { stroke:#2563eb; stroke-width:3; marker-end:url(#arrow); }
+    .txt { font-family:Arial, sans-serif; fill:#111827; font-size:16px; font-weight:bold; }
+    .small { font-family:Arial, sans-serif; fill:#475569; font-size:13px; }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect class="box" x="30" y="65" width="150" height="80"/>
+  <rect class="box" x="235" y="65" width="150" height="80"/>
+  <rect class="box" x="440" y="65" width="150" height="80"/>
+  <rect class="box" x="645" y="65" width="220" height="80"/>
+  <line class="edge" x1="180" y1="105" x2="235" y2="105"/>
+  <line class="edge" x1="385" y1="105" x2="440" y2="105"/>
+  <line class="edge" x1="590" y1="105" x2="645" y2="105"/>
+  <text class="txt" x="55" y="96">Project graph</text>
+  <text class="small" x="52" y="122">nodes, edges, fibres</text>
+  <text class="txt" x="256" y="96">Cycle defect</text>
+  <text class="small" x="260" y="122">global incoherence</text>
+  <text class="txt" x="462" y="96">Candidates</text>
+  <text class="small" x="462" y="122">rank repair locations</text>
+  <text class="txt" x="675" y="96">Validation traps</text>
+  <text class="small" x="674" y="122">no-repair, refactor, semantic</text>
+</svg>

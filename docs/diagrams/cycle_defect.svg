@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="260" viewBox="0 0 780 260">
+  <rect width="780" height="260" fill="#ffffff"/>
+  <style>
+    .node { fill:#f5f7fb; stroke:#1f2937; stroke-width:2; }
+    .edge { stroke:#2563eb; stroke-width:3; fill:none; marker-end:url(#arrow); }
+    .txt { font-family:Arial, sans-serif; fill:#111827; font-size:18px; }
+    .small { font-family:Arial, sans-serif; fill:#374151; font-size:15px; }
+    .warn { fill:#b91c1c; font-weight:bold; }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <circle class="node" cx="145" cy="80" r="40"/>
+  <circle class="node" cx="390" cy="80" r="40"/>
+  <circle class="node" cx="265" cy="195" r="40"/>
+  <text class="txt" x="139" y="87">a</text>
+  <text class="txt" x="384" y="87">b</text>
+  <text class="txt" x="259" y="202">c</text>
+  <path class="edge" d="M185 80 C245 55, 300 55, 350 80"/>
+  <path class="edge" d="M370 114 C340 150, 315 175, 300 185"/>
+  <path class="edge" d="M229 181 C185 158, 150 127, 145 120"/>
+  <text class="small" x="250" y="45">x_ab</text>
+  <text class="small" x="340" y="155">x_bc</text>
+  <text class="small" x="115" y="155">x_ca</text>
+  <text class="txt" x="470" y="90">Coherent cycle:</text>
+  <text class="small" x="470" y="120">x_ab + x_bc + x_ca = 0</text>
+  <text class="txt warn" x="470" y="165">Cycle defect:</text>
+  <text class="small" x="470" y="195">x_ab + x_bc + x_ca != 0</text>
+</svg>

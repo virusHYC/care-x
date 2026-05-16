@@ -1,25 +1,53 @@
 # CARE-X
 
-CARE-X is an early research benchmark for **Coherence-Aware Repair Evaluation** on typed project graphs.
+**CARE-X** is a research prototype and synthetic benchmark for **Coherence-Aware Repair Evaluation**.
 
-The core question is narrow:
+The simple problem is this:
 
-> Can graph/sheaf-style local-to-global diagnostics help localize repairs when local checks pass but a project graph is globally incoherent?
+> Large systems fail because local fixes do not automatically compose.
 
-This repository currently contains **Stage 1**: a controlled synthetic benchmark with planted defects, adversarial traps, baselines, saved seeds, machine-readable outputs, tests, figures, and a short report.
+In a large codebase, service graph, proof graph, or AI-assisted project, a patch can look correct locally while creating a distant global inconsistency. CARE-X studies this failure mode as a graph problem: local components are nodes, compatibility promises are edges, and global failures often appear on cycles.
 
-## Current Claim
+CARE-X is not yet a production program analyzer. The current repository contains Stage 1: a controlled synthetic benchmark for typed project graphs with planted repair labels, adversarial traps, baselines, saved seeds, tests, figures, and a short report.
 
-Stage 1 passes on controlled synthetic typed project graphs.
+## Why This Matters
 
-The claim is intentionally limited. CARE-X is not yet a production program analyzer and does not yet accept arbitrary repositories as input. The missing next layer is a domain extractor that turns real artifacts, such as OpenAPI schemas, TypeScript packages, Lean dependency graphs, or service contracts, into typed project graphs.
+Modern software is increasingly maintained by teams, automation, and AI coding agents. More patches will be proposed faster. That makes one old problem sharper: local checks, local tests, and local reviews may miss global incoherence.
+
+CARE-X asks:
+
+> Can we evaluate repair methods by whether they preserve global project coherence, not only by whether they pass local checks?
+
+## The Mathematical Core
+
+The smallest model is a cycle:
+
+```text
+a -> b -> c -> a
+```
+
+![Cycle defect](docs/diagrams/cycle_defect.svg)
+
+Each edge transports information from one local component to the next. If the transports are coherent, going around the cycle returns to where we started. In an additive toy model:
+
+```text
+x_ab + x_bc + x_ca = 0
+```
+
+If instead:
+
+```text
+x_ab + x_bc + x_ca != 0
+```
+
+then the cycle has a global defect. CARE-X asks which edge, node, or local repair candidate most plausibly explains that defect.
 
 ## What CARE-X Takes As Input
 
-CARE-X operates on a typed project graph:
+CARE-X operates on a **typed project graph**:
 
 - nodes: files, services, modules, schemas, proof units, or other project components;
-- edges: compatibility promises or transports between components;
+- edges: compatibility promises between components;
 - fibres/local states: local semantic objects attached to nodes;
 - transports: how local information should translate across edges;
 - oracles: tests, contracts, semantic checks, or local evidence signals.
@@ -37,6 +65,20 @@ CARE-X ranks repair candidates and reports benchmark metrics:
 - semantic-invisibility trap behavior;
 - baseline comparisons.
 
+## Current Evidence
+
+Stage 1 passes on controlled synthetic typed project graphs.
+
+| Method | Top-3 recall | MRR | No-repair FPR |
+|---|---:|---:|---:|
+| CARE-X multi-signal | 1.00 | 1.00 | 0.00 |
+| Curvature-only | 0.62 | 0.54 | 0.00 |
+| Test-only | 0.66 | 0.58 | 0.00 |
+| Edge-change | 0.22 | 0.23 | 1.00 |
+| Random | 0.38 | 0.35 | 1.00 |
+
+This result is synthetic-only. It shows that the benchmark idea is executable and that the traps are testable. It does not show that CARE-X works on arbitrary real repositories.
+
 ## Quickstart
 
 ```powershell
@@ -45,7 +87,11 @@ python scripts\run_benchmark.py
 python -m unittest discover -s tests -v
 ```
 
-Continuous integration may use `python scripts\run_benchmark.py --skip-report` when LaTeX is not installed. That still checks the benchmark gates and machine-readable outputs.
+For environments without LaTeX:
+
+```powershell
+python scripts\run_benchmark.py --skip-report
+```
 
 The benchmark writes:
 
@@ -57,38 +103,33 @@ The benchmark writes:
 - `figures/*.svg`
 - `report/carex_stage1_report.pdf`
 
-## Stage 1 Gates
+## What This Does Not Claim
 
-CARE-X Stage 1 passes only if:
+CARE-X does not yet:
 
-- Top-3 recall is at least `0.80`;
-- no-repair false-positive rate is at most `0.10`;
-- gauge-refactor fixture passes;
-- semantic-invisibility fixture passes;
-- multi-signal CARE-X beats curvature-only and test-only baselines.
+- accept arbitrary source-code repositories as raw input;
+- extract typed project graphs from real systems;
+- prove that real-world bugs can be localized by cycle defects alone;
+- claim new sheaf or gauge theory.
 
-Current checked result:
+The next research risk is extraction. If useful typed project graphs cannot be extracted from real domains, CARE-X remains a synthetic benchmark.
 
-| Method | Top-3 recall | MRR | No-repair FPR |
-|---|---:|---:|---:|
-| CARE-X multi-signal | 1.00 | 1.00 | 0.00 |
-| Curvature-only | 0.62 | 0.54 | 0.00 |
-| Test-only | 0.66 | 0.58 | 0.00 |
-| Edge-change | 0.22 | 0.23 | 1.00 |
-| Random | 0.38 | 0.35 | 1.00 |
+## How To Collaborate
 
-## Scientific Boundary
+The most useful collaborations are concrete:
 
-CARE-X builds on known graph, sheaf, gauge, and repair-localization ideas. The candidate contribution here is not a new theorem of sheaf theory. It is a reproducible benchmark discipline for testing local-to-global repair localization under controlled traps.
+- build graph extractors for OpenAPI/protobuf, TypeScript monorepos, Lean projects, or service contracts;
+- provide real patch histories where local fixes created global failures;
+- propose stronger baselines and adversarial fixtures;
+- connect CARE-X to AI coding-agent review workflows;
+- audit the mathematics: what is genuinely sheaf/gauge structure, and what is useful engineering language?
 
-Stage 2 should test whether useful typed project graphs can be extracted from a real domain.
+See:
 
-Recommended next domains:
-
-1. OpenAPI/protobuf contract graphs.
-2. Small TypeScript monorepos.
-3. Lean or proof dependency graphs.
-4. Microservice compatibility graphs.
+- `docs/position_note.md`
+- `docs/examples.md`
+- `docs/collaboration.md`
+- `paper/carex_position_note.pdf`
 
 ## Repository Layout
 
@@ -98,13 +139,10 @@ scripts/      fixture and benchmark runners
 tests/        unittest gate checks
 results/      current machine-readable Stage 1 outputs
 figures/      current SVG diagnostic plots
-report/       current short PDF report and readback
-docs/         concept, limitations, and roadmap
+report/       current short benchmark report and readback
+docs/         position note, examples, limitations, roadmap
+paper/        LaTeX/PDF position note
 ```
-
-## Continuous Integration
-
-See `docs/ci.md` for the intended GitHub Actions checks. The first public push keeps CI as documentation because the publishing token may not have GitHub's `workflow` scope.
 
 ## License
 

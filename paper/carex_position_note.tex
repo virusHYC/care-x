@@ -1,0 +1,169 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\usepackage{array}
+\usepackage{hyperref}
+
+\title{CARE-X: Local Fixes, Global Failures, and the Geometry of Software Repair}
+\author{Ethan Huang}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Large systems fail because local fixes do not automatically compose. A patch can pass local tests, local type checks, and local review while introducing a global inconsistency elsewhere in the project. CARE-X studies this failure mode as a graph problem: components are nodes, compatibility promises are edges, and some failures live on cycles rather than on isolated files. The current evidence is deliberately limited: Stage 1 passes on controlled synthetic typed project graphs. The next step is not to claim production readiness, but to build real extractors and stronger baselines.
+\end{abstract}
+
+\section{The Problem}
+
+Industrial software is no longer a small program with a single control flow. It is often a graph of services, schemas, generated clients, tests, deployment flags, proofs, documentation, ownership boundaries, and AI-generated patches.
+
+In such systems, local correctness is not enough. A local fix may satisfy the immediate test while breaking a compatibility cycle elsewhere. This is familiar to engineers as regression, integration failure, architecture drift, or "fix one bug, create another."
+
+CARE-X asks whether this can be measured more explicitly:
+
+\begin{quote}
+Can we evaluate repair methods by whether they preserve global project coherence, not only by whether they pass local checks?
+\end{quote}
+
+\section{A Famous Failure Pattern}
+
+Knight Capital's 2012 trading incident is a useful industrial warning. The SEC order describes a new deployment related to the Retail Liquidity Program, old Power Peg code that remained callable, an inconsistent deployment across eight servers, and a rapid global failure that produced more than \$460 million in losses.\footnote{\url{https://www.sec.gov/litigation/admin/2013/34-70694.pdf}}
+
+CARE-X does not claim it would have prevented Knight Capital. The point is narrower: the incident shows why local deployment facts, dormant behavior, and global system state must be considered together.
+
+Ariane 5 Flight 501 gives a second classic example. Software behavior reused from Ariane 4 continued under Ariane 5 conditions, where the trajectory produced horizontal velocity values outside the assumptions of the retained software.\footnote{\url{https://sma.nasa.gov/LaunchVehicle/ariane5.html}; \url{https://cseweb.ucsd.edu/~goguen/courses/230/ariane5report.pdf}} Again, the lesson is not that CARE-X solves launch-vehicle validation. The lesson is that local reuse assumptions can fail under a changed global system.
+
+\section{The Mathematical Core}
+
+The smallest CARE-X picture is a cycle:
+
+\[
+\texttt{a -> b -> c -> a}.
+\]
+
+Let each edge carry a transport:
+
+\[
+T_{ab}:F_a\to F_b,\qquad T_{bc}:F_b\to F_c,\qquad T_{ca}:F_c\to F_a .
+\]
+
+Global coherence asks whether the composite around the cycle is close to the identity:
+
+\[
+H = T_{ca}T_{bc}T_{ab},\qquad H = I .
+\]
+
+In the simplest additive scalar model,
+
+\[
+b=a+x_{ab},\qquad c=b+x_{bc},\qquad a=c+x_{ca},
+\]
+
+so coherence means
+
+\[
+x_{ab}+x_{bc}+x_{ca}=0 .
+\]
+
+A nonzero sum is a cycle defect. Repair localization asks which edge, node, or local state should be changed to remove the defect.
+
+\section{From Toy Cycle To Project Graph}
+
+CARE-X works with typed project graphs:
+
+\begin{itemize}
+\item nodes are files, services, schemas, modules, proof units, or components;
+\item edges are compatibility promises;
+\item fibres are local semantic states;
+\item transports describe how information moves across edges;
+\item oracles are tests, contracts, semantic probes, or review signals.
+\end{itemize}
+
+A practical example is:
+
+\[
+\texttt{API schema -> backend type -> frontend client -> API schema}.
+\]
+
+Each local edge may look plausible. The backend type may compile, the frontend may build, and the schema may remain syntactically valid. But the full cycle may no longer commute.
+
+\section{What CARE-X Measures}
+
+CARE-X ranks repair candidates in typed project graphs. Stage 1 includes five fixture classes:
+
+\begin{itemize}
+\item no-repair cases, where false positives should be avoided;
+\item single-edge visible defects;
+\item gauge/refactor cases, where representation changes should not be mistaken for real defects;
+\item semantic-invisibility cases, where curvature-only scoring misses a defect;
+\item nonunique repairs, where several candidate repairs are valid.
+\end{itemize}
+
+The important idea is not one scoring formula. The important idea is an evidence discipline: a repair-localization method should be tested against local-to-global traps, not only against ordinary local examples.
+
+\section{Stage 1 Evidence}
+
+The current benchmark uses 50 deterministic synthetic cases over graph sizes from 3 to 12 and fibre dimensions from 1 to 5.
+
+\begin{center}
+\begin{tabular}{lccc}
+\hline
+Method & Top-3 recall & MRR & No-repair FPR\\
+\hline
+CARE-X multi-signal & 1.00 & 1.00 & 0.00\\
+Curvature-only & 0.62 & 0.54 & 0.00\\
+Test-only & 0.66 & 0.58 & 0.00\\
+Edge-change & 0.22 & 0.23 & 1.00\\
+Random & 0.38 & 0.35 & 1.00\\
+\hline
+\end{tabular}
+\end{center}
+
+This should be read as a controlled synthetic benchmark pass. It says the benchmark is executable and the traps are measurable. It does not say CARE-X works on arbitrary real programs.
+
+\section{What This Does Not Prove}
+
+CARE-X does not yet provide:
+
+\begin{itemize}
+\item an extractor from arbitrary repositories to typed project graphs;
+\item real bug datasets with ground-truth repair labels;
+\item proof that cycle defects explain real maintenance failures;
+\item production-quality patch review;
+\item new sheaf or gauge theory.
+\end{itemize}
+
+The biggest open risk is extraction. If the graph cannot be built from real domains, the method remains a synthetic benchmark.
+
+\section{Why AI Makes This Urgent}
+
+AI coding agents increase patch velocity. That is useful, but it also increases the need for global review. A coding agent may produce a patch that satisfies the local issue statement while bending a compatibility cycle elsewhere.
+
+CARE-X is therefore positioned as an evaluation and guardrail direction for AI-assisted software work:
+
+\begin{quote}
+Do not only ask whether a patch fixes the local bug. Ask whether it preserves the project graph.
+\end{quote}
+
+\section{Collaboration Agenda}
+
+The next useful work is concrete:
+
+\begin{itemize}
+\item build an extractor for OpenAPI/protobuf, TypeScript monorepos, Lean projects, or service contracts;
+\item collect patch histories where local fixes caused global failures;
+\item design stronger baselines;
+\item add adversarial fixtures;
+\item test CARE-X against AI coding-agent patches;
+\item audit the mathematics and remove any language that does not buy computability.
+\end{itemize}
+
+CARE-X should go public now not because it is finished, but because the remaining work requires collaborators who know real project graphs.
+
+\section*{Related Signals}
+
+Regression bugs in the Linux kernel, reopened bug studies, and industrial automated repair systems such as Getafix all point to the practical importance of patch quality, repair suggestion, and post-fix validation.\footnote{\url{https://arxiv.org/abs/2411.02091}; \url{https://arxiv.org/abs/2202.08701}; \url{https://arxiv.org/abs/1902.06111}} CARE-X asks a complementary question: whether a local repair preserves global graph coherence.
+
+\end{document}
